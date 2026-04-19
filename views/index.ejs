@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Creative - Start Bootstrap Theme</title>
+    <!-- Adding incliude page -->
+    <% include ./include/inc-top %>
+
+  </head>
+
+  <body id="page-top">
+   
+    <!-- Navigation -->
+    <% include ./include/inc-nav %>
+    
+    <header class="masthead text-center text-white d-flex">
+      <div class="container my-auto">
+        <div class="row">
+          <div class="col-lg-15 mx-auto">
+            <h1 class="text-uppercase" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.9);">
+              <strong>Computer Science Club of University of Houston</strong>
+            </h1>
+            <hr>
+          </div>
+          <div class="col-lg-10 mx-auto">
+            <p class="text-faded mb-5" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.9);">Where curiosity meets code and ideas come to life. Step inside and discover what you can create.</p>
+            <a class="btn btn-primary btn-xl js-scroll-trigger" href="#about">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="bg-primary" id="about">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 mx-auto text-center">
+            <h2 class="section-heading text-white">Here's a little bit about us.</h2>
+            <hr class="light my-4">
+            <p class="text-faded mb-4">The Computer Science Club is dedicated to bringing students together to explore technology, build real-world skills, and grow as innovators. Through hands-on projects, workshops, and collaborative events, members gain experience in coding, problem-solving, and teamwork. Whether you're just starting out or already experienced, our club offers a supportive space to learn, connect, and create.</p>
+            <p class="text-faded mb-4">Meeting Schedule:</p>
+            <p class="text-faded mb-4">Monday / Wednesday / Friday: 6:00 PM - 8:00 PM</p>
+            <p class="text-faded mb-4">Brazos Hall: Student Lounge BH 147</p>
+            <a class="btn btn-light btn-xl js-scroll-trigger" href="#activities">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="activities">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 text-center">
+            <h2 class="section-heading">Where Ideas Turn Into Action.</h2>
+            <hr class="my-4">
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3 col-md-6 text-center">
+            <div class="service-box mt-5 mx-auto">
+              <i class="fa fa-4x fa-laptop text-primary mb-3 sr-icons"></i>
+              <h3 class="mb-3">Coding Workshops</h3>
+              <p class="text-muted mb-0">Learn programming languages through hands-on practice and guided projects.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 text-center">
+            <div class="service-box mt-5 mx-auto">
+              <i class="fa fa-4x fa-users text-primary mb-3 sr-icons"></i>
+              <h3 class="mb-3">Group Projects</h3>
+              <p class="text-muted mb-0">Collaborate with peers on real-world software development projects.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 text-center">
+            <div class="service-box mt-5 mx-auto">
+              <i class="fa fa-4x fa-trophy text-primary mb-3 sr-icons"></i>
+              <h3 class="mb-3">Hackathons</h3>
+              <p class="text-muted mb-0">Participate in timed coding challenges to solve problems creatively.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 text-center">
+            <div class="service-box mt-5 mx-auto">
+              <i class="fa fa-4x fa-microphone text-primary mb-3 sr-icons"></i>
+              <h3 class="mb-3">Guest Speakers</h3>
+              <p class="text-muted mb-0">Hear from industry professionals about their experiences and insights.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="container-fluid p-0 mt-5">
+        <div class="row no-gutters popup-gallery">
+          <div class="col-lg-4 col-sm-6">
+            <a class="portfolio-box" href="/resources/img/coding.jpg">
+              <img class="img-fluid" src="/resources/img/coding.jpg" alt="Coding Workshop">              
+            </a>
+          </div>
+          <div class="col-lg-4 col-sm-6">
+            <a class="portfolio-box" href="/resources/img/group.jpg">
+              <img class="img-fluid" src="/resources/img/group.jpg" alt="Group Projects">              
+            </a>
+          </div>
+          <div class="col-lg-4 col-sm-6">
+            <a class="portfolio-box" href="/resources/img/hackathon.jpg">
+              <img class="img-fluid" src="/resources/img/hackathon.jpg" alt="Hackathon">              
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>    
+
+    <section id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 text-center">
+            <h2 class="section-heading">Contact</h2>
+            <hr class="my-4">
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 col-md-10 mx-auto">
+            <p>“Looking to become a member? Join a community where you can grow your skills, work on exciting projects, and connect with others who share your passion for technology. If you would like to donate, your support helps us provide resources, host events, and create opportunities for every member to succeed.</p>
+            <form name="sentMessage" id="contactForm" novalidate action="/send-message" method="post">
+              <div class="control-group">
+                <div class="form-group floating-label-form-group controls">
+                  <label>First Name</label>
+                  <input name="first_name" type="text" class="form-control" placeholder="First Name" id="first_name" required>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <div class="form-group floating-label-form-group controls">
+                  <label>Last Name</label>
+                  <input name="last_name" type="text" class="form-control" placeholder="Last Name" id="last_name" required>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <div class="form-group floating-label-form-group controls">
+                  <label>Email Address</label>
+                  <input name="email" type="email" class="form-control" placeholder="Email Address" id="email" required>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <div class="form-group floating-label-form-group controls">
+                  <label>Membership Type</label>
+                  <select name="membership_type" class="form-control" id="membership_type" required>
+                    <option value="" disabled selected>Select Membership Type</option>
+                    <option value="Regular">Regular</option>
+                    <option value="Premium">Premium</option>
+                    <option value="Volunteer">Volunteer</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <div class="form-group floating-label-form-group controls">
+                  <label>Donation Amount</label>
+                  <input name="donation_amount" type="number" class="form-control" placeholder="Donation Amount" id="donation_amount" required>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <div class="form-group floating-label-form-group controls">
+                  <label>Payment Method</label>
+                  <select name="payment_method" class="form-control" id="payment_method" required>
+                    <option value="" disabled selected>Select Payment Method</option>
+                    <option value="Mastercard">Mastercard</option>
+                    <option value="Visa">Visa</option>
+                    <option value="American Express">American Express</option>
+                  </select>
+                </div>
+              </div>
+
+              <br>
+              <div id="success"></div>
+
+              <div class="form-group text-center">
+                <button type="submit" class="btn btn-primary" id="sendMessageButton">Send</button>
+              </div>
+
+              <!-- SOCIAL ICONS (ONLY ADDITION) -->
+              <div class="text-center mt-5">
+                <a href="#" class="mx-2">
+                  <i class="fa fa-facebook fa-2x text-primary"></i>
+                </a>
+                <a href="#" class="mx-2">
+                  <i class="fa fa-twitter fa-2x text-primary"></i>
+                </a>
+                <a href="#" class="mx-2">
+                  <i class="fa fa-instagram fa-2x text-primary"></i>
+                </a>
+              </div>
+
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Add include page -->
+    <% include ./include/inc-footer %>
+
+  </body>
+
+</html>
